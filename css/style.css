@@ -1,0 +1,367 @@
+
+.page-bg {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #d8a7b2 0%, #e8e8e8 55%, #f2f2f2 100%);
+}
+
+
+.frame-1300 {
+  
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 80px;
+}
+
+/* container u okviru frame-a: tačno 1140 */
+.wf-container {
+  max-width: 1140px;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+
+.wf-row {
+  --bs-gutter-x: 20px;
+}
+
+
+.wf-header {
+  background: rgba(170, 60, 70, 0.55);
+  padding: 16px 0 10px;
+  font-family: "inria serif";
+  font-weight: 700;
+}
+
+
+.wf-logo {
+  font-weight: 800;
+  font-size: 34px;
+  color: #1b1b1b;
+  letter-spacing: 0.5px;
+}
+
+
+.wf-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.wf-nav a {
+  text-decoration: none;
+  color: #1b1b1b;
+  font-weight: 600;
+}
+
+.wf-nav a.sale {
+  color: #b1202a;
+  font-weight: 800;
+}
+
+/* SEARCH + ICONS desno */
+.wf-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 14px;
+  color:rgba(190, 169, 169, 1) ;
+}
+
+.wf-search {
+  height: 36px;
+  width: 250px;            
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.55);
+  color:rgba(131, 103, 103, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 24px;
+  font-family: "Instrument sans";
+}
+
+.wf-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.35);
+  color:rgba(190, 169, 169, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.wf-icon:hover {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+
+.wf-breadcrumb {
+  margin-top: 10px;
+  font-weight: 20px;
+  color: #1b1b1b;
+  font-family: "Instrument sans";
+}
+
+.wf-breadcrumb .sep {
+  margin: 0 8px;
+  opacity: 0.7;
+}
+
+
+.wf-main {
+  padding: 64px 0 40px;
+}
+
+.wf-title {
+  text-align: center;
+  font-weight: 800;
+  margin-bottom: 18px;
+  color: #1b1b1b;
+}
+
+/* LOGIN CARD */
+.wf-card {
+  border-radius: 14px;
+  background: rgba(110, 90, 120, 0.25);
+}
+
+.wf-card-body {
+  padding: 32px;
+}
+
+
+.wf-label {
+  font-weight: 600;
+  color: #1b1b1b;
+}
+
+
+.wf-input {
+  height: 42px;
+  border-radius: 999px !important;
+  border: 0;
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.wf-input:focus {
+  box-shadow: 0 0 0 0.25rem rgba(0, 0, 0, 0.15);
+}
+
+
+.wf-row-remember {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 18px 0 22px;
+}
+
+.wf-remember {
+  font-weight: 600;
+}
+
+.wf-forgot {
+  color: #6b6bf0;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+.wf-forgot:hover {
+  text-decoration: underline;
+}
+
+
+.wf-btn {
+  height: 46px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.75);
+  border: 0;
+  color: #fff;
+  font-weight: 700;
+}
+.wf-btn:hover {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+
+.wf-footer {
+  padding: 80px 0 30px;
+}
+
+.wf-footer-title {
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  margin-bottom: 16px;
+  color: #1b1b1b;
+}
+
+.wf-footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+  color: #1b1b1b;
+}
+
+
+.wf-social {
+  display: flex;
+  justify-content: flex-end;
+  gap: 26px;
+  margin-top: 26px;
+}
+
+.wf-social a {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.08);
+  color: #1b1b1b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  text-decoration: none;
+}
+
+.wf-social a:hover {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+
+@media (max-width: 991.98px) {
+  .frame-1300 {
+    padding: 0 16px;
+  }
+  .wf-search {
+    width: 180px;
+  }
+  .wf-social {
+    justify-content: center;
+  }
+}
+
+.wf-breadcrumb a{
+  color:#1b1b1b;
+  text-decoration: none;
+  font-weight: 600;
+}
+.wf-breadcrumb a:hover{
+  text-decoration: underline;
+}
+
+
+.wf-search-input{
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: rgba(190, 169, 169, 1);
+  font-family: "Instrument sans";
+  padding: 0 12px;
+}
+.wf-search-input::placeholder{
+  color: rgba(190, 169, 169, .7);
+}
+
+/* Kartice proizvoda */
+.wf-product-card{
+  border-radius: 14px;
+  background: rgba(110, 90, 120, 0.20);
+  overflow: hidden;
+  height: 100%;
+  border: 1px solid rgba(0,0,0,.06);
+}
+
+.wf-product-img{
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  display: block;
+  background: rgba(0,0,0,.08);
+}
+
+.wf-product-body{
+  padding: 18px;
+}
+
+.wf-product-title{
+  font-family: "Inria Serif";
+  font-weight: 800;
+  font-size: 20px;
+  margin: 0 0 8px;
+  color: #1b1b1b;
+}
+
+.wf-product-price{
+  font-family: "Instrument sans";
+  font-weight: 800;
+  color: #1b1b1b;
+  margin-bottom: 14px;
+}
+
+
+.wf-divider{
+  border-top: 1px solid rgba(0,0,0,.25);
+  margin: 26px 0;
+}
+
+
+.wf-cartbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.10);
+  color: #1b1b1b;
+  font-family: "Instrument sans";
+  font-weight: 700;
+}
+
+.wf-cartbar-left{
+  display:flex;
+  align-items:center;
+  gap: 10px;
+}
+
+
+.wf-fieldset{
+  border: 1px solid rgba(0,0,0,.15);
+  border-radius: 14px;
+  padding: 14px;
+  background: rgba(0,0,0,.08);
+}
+
+.wf-legend{
+  font-family: "Instrument sans";
+  font-weight: 800;
+  font-size: 14px;
+  padding: 0 10px;
+  width: auto;
+  color:#1b1b1b;
+}
+
+
+.wf-success{
+  border-radius: 14px;
+  padding: 12px 14px;
+  background: rgba(0,0,0,.10);
+  color: #1b1b1b;
+  font-family: "Instrument sans";
+  font-weight: 700;
+}
+
+
+.wf-footer-list a{
+  color:#1b1b1b;
+  text-decoration:none;
+}
+.wf-footer-list a:hover{
+  text-decoration: underline;
+}

@@ -1,0 +1,23 @@
+
+
+.product-card {
+    display: inline-block;
+    width: 30%;
+vertical-align: top;
+box-sizing: border-box;
+}
+
+.product-card h3 {
+    width: 200px;
+    display: inline-block;
+  margin: 10px;
+  vertical-align: top;
+}
+
+.product-card img {
+    width: 140px;
+    height: 190px;
+    object-fit: contain;
+    display:block
+}
+    
